@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pinkflix</title>
+  <link rel="stylesheet" href="tema.css">
+</head>
+
+<body>
+
+<!-- MODAL (PINDAH KE DALAM BODY) -->
+<div id="videoModal" class="modal">
+  <span class="close" onclick="closeVideo()">&times;</span>
+  <iframe id="modalPlayer" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>💖 PinkFlix</h2>
+  <input type="text" placeholder="Cari video..." id="search">
+</div>
+
+<!-- CATEGORY BAR -->
+<div class="category-bar">
+  <button class="active">Semua</button>
+  <button>Trending</button>
+  <button>Romance</button>
+  <button>Horror</button>
+  <button>Music</button>
+  <button>Podcast</button>
+  <button>Animasi</button>
+</div>
+
+<!-- TRENDING -->
+<h3 class="title">✨ Trending</h3>
+<div class="row">
+
+  <div class="card" onclick="playVideo('6F3uo4s3fNM')">
+    <img src="https://img.youtube.com/vi/6F3uo4s3fNM/0.jpg">
+    <p>JUJUTSU KAISEN The Culling Game Special Episode</p>
+  </div>
+
+  <div class="card" onclick="playVideo('G1p4SnUH0bc')">
+    <img src="https://img.youtube.com/vi/G1p4SnUH0bc/0.jpg">
+    <p>The Catch Up Club Eps. 04</p>
+  </div>
+
+  <div class="card" onclick="playVideo('S-XxKVxZ2fU')">
+    <img src="https://img.youtube.com/vi/S-XxKVxZ2fU/0.jpg">
+    <p>ONE PIECE: Season 2</p>
+  </div>
+
+  <div class="card" onclick="playVideo('oSeqs_xeqv4')">
+    <img src="https://img.youtube.com/vi/oSeqs_xeqv4/0.jpg">
+    <p>The Punisher</p>
+  </div>
+
+  <div class="card" onclick="playVideo('Ga4rG82wC10')">
+    <img src="https://img.youtube.com/vi/Ga4rG82wC10/0.jpg">
+    <p>Tunggu Aku Sukses Nanti</p>
+  </div>
+
+  <div class="card" onclick="playVideo('ly1Td6hVYT4')">
+    <img src="https://img.youtube.com/vi/ly1Td6hVYT4/0.jpg">
+    <p>Danur: The Last Chapter</p>
+  </div>
+
+</div>
+
+<!-- ROMANCE -->
+<h3 class="title">✨ Romance</h3>
+<div class="row">
+
+  <div class="card" onclick="playVideo('Sh4YAfkhFaE')">
+    <img src="https://img.youtube.com/vi/Sh4YAfkhFaE/0.jpg">
+    <p>AZZAMINE</p>
+  </div>
+
+  <div class="card" onclick="playVideo('lwycmhvk_s0')">
+    <img src="https://img.youtube.com/vi/lwycmhvk_s0/0.jpg">
+    <p>Ao Haru Ride</p>
+  </div>
+
+  <div class="card" onclick="playVideo('uIUQECEPfsc')">
+    <img src="https://img.youtube.com/vi/uIUQECEPfsc/0.jpg">
+    <p>The 1975 - About You</p>
+  </div>
+
+  <div class="card" onclick="playVideo('MaTIfXu_c-k')">
+  <img src="https://img.youtube.com/vi/MaTIfXu_c-k/0.jpg">
+  <p>A Royal in Paradise | Full Romantic Comedy Movie</p>
+</div>
+
+<div class="card" onclick="playVideo('8m-s_ijj-lc')">
+  <img src="https://img.youtube.com/vi/8m-s_ijj-lc/0.jpg">
+  <p>I LOVE YOU FROM 38.000 FEET FULL MOVIE </p>
+</div>
+
+<div class="card" onclick="playVideo('MgXSfAQmTr0')">
+  <img src="https://img.youtube.com/vi/MgXSfAQmTr0/0.jpg">
+  <p>Melodylan (2019) - Full Movie </p>
+</div>
+
+</div>
+
+<!-- HORROR -->
+<h3 class="title">✨ Horror</h3>
+<div class="row">
+
+  <div class="card" onclick="playVideo('Vw3xYsSRAnU')">
+    <img src="https://img.youtube.com/vi/Vw3xYsSRAnU/0.jpg">
+    <p>ALAS KORBAN</p>
+  </div>
+
+  <div class="card" onclick="playVideo('AgEUWTXCT_E')">
+    <img src="https://img.youtube.com/vi/AgEUWTXCT_E/0.jpg">
+    <p>Sunyi</p>
+  </div>
+
+  <div class="card" onclick="playVideo('WVSvEqsdaRg')">
+  <img src="https://img.youtube.com/vi/WVSvEqsdaRg/0.jpg">
+  <p>JAILANGKUNG | Nonton Film Gratis |</p>
+</div>
+
+<div class="card" onclick="playVideo('-3UVwD1I-pg')">
+  <img src="https://img.youtube.com/vi/-3UVwD1I-pg/0.jpg">
+  <p>PETAKA GUNUNG GEDE | FILM HOROR INDONESIA</p>
+</div>
+
+<div class="card" onclick="playVideo('MVl13Y6hAIc')">
+  <img src="https://img.youtube.com/vi/MVl13Y6hAIc/0.jpg">
+  <p>Pencarian Terakhir (2025) Full Movie</p>
+</div>
+
+<div class="card" onclick="playVideo('NNFRH_NJBDQ')">
+  <img src="https://img.youtube.com/vi/NNFRH_NJBDQ/0.jpg">
+  <p>FILM HOROR BANGKITNYA MAYIT: THE DARK SOUL (2021)</p>
+</div>
+
+</div>
+
+<!-- MUSIC -->
+<h3 class="title">✨ Music</h3>
+<div class="row">
+
+  <div class="card" onclick="playVideo('e-fA-gBCkj0')">
+    <img src="https://img.youtube.com/vi/e-fA-gBCkj0/0.jpg">
+    <p>Bruno Mars - Locked Out Of Heaven (Official Music Video)</p>
+  </div>
+
+  <div class="card" onclick="playVideo('-QgvP8K1b4I')">
+    <img src="https://img.youtube.com/vi/-QgvP8K1b4I/0.jpg">
+    <p>LANY - Thru These Tears (Official Video)</p>
+  </div>
+
+  <div class="card" onclick="playVideo('38_bAaFI41w')">
+  <img src="https://img.youtube.com/vi/38_bAaFI41w/0.jpg">
+  <p>Ifan Seventeen - Jangan Paksa Rindu</p>
+</div>
+
+<div class="card" onclick="playVideo('yd1bQpQLcoY')">
+  <img src="https://img.youtube.com/vi/yd1bQpQLcoY/0.jpg">
+  <p>for Revenge - Penyangkalan (Official Music Video)</p>
+</div>
+
+<div class="card" onclick="playVideo('gS9o1FAszdk')">
+  <img src="https://img.youtube.com/vi/gS9o1FAszdk/0.jpg">
+  <p>THE SCRIPT - THE MAN WHO CAN'T BE MOVED (OFFICIAL VIDEO)</p>
+</div>
+
+<div class="card" onclick="playVideo('5Wq1iDyEjF8')">
+  <img src="https://img.youtube.com/vi/5Wq1iDyEjF8/0.jpg">
+  <p>SIENNA SPIRO - THE VISITOR</p>
+</div>
+
+<div class="card" onclick="playVideo('WhEUZrB2Osc')">
+  <img src="https://img.youtube.com/vi/WhEUZrB2Osc/0.jpg">
+  <p>Pamungkas - Berapa Kali Kita Akan Saling Memaafkan</p>
+</div>
+
+<div class="card" onclick="playVideo('X-EK60rmcQs')">
+  <img src="https://img.youtube.com/vi/X-EK60rmcQs/0.jpg">
+  <p>Barasuara - Terbuang Dalam Waktu</p>
+</div>
+
+<div class="card" onclick="playVideo('Ahha3Cqe_fk')">
+  <img src="https://img.youtube.com/vi/Ahha3Cqe_fk/0.jpg">
+  <p>Katy Perry - The One That Got Away </p>
+</div>
+
+<div class="card" onclick="playVideo('LMIS2PMqCL0')">
+  <img src="https://img.youtube.com/vi/LMIS2PMqCL0/0.jpg">
+  <p>dia & INDAHKUS - MALU MALU (Official Music Video) </p>
+</div>
+
+<div class="card" onclick="playVideo('7U20i3bMX10')">
+  <img src="https://img.youtube.com/vi/7U20i3bMX10/0.jpg">
+  <p>Hindia - Rumah ke Rumah (Official Music Video) </p>
+</div>
+
+<div class="card" onclick="playVideo('Nskf70DMR60')">
+  <img src="https://img.youtube.com/vi/Nskf70DMR60/0.jpg">
+  <p>enau feat. Ari Lesmana - Sesi Potret (Official Music Video) </p>
+</div>
+
+</div>
+
+<h3 class="title">✨ Podcast</h3>
+<div class="row">
+
+<div class="card" onclick="playVideo('QaCGxZvDggE')">
+  <img src="https://img.youtube.com/vi/QaCGxZvDggE/0.jpg">
+  <p>The Catch Up Club Eps. 10 - Love is Cinta</p>
+</div>
+
+<div class="card" onclick="playVideo('1Cn3Y-8zRSw')">
+  <img src="https://img.youtube.com/vi/1Cn3Y-8zRSw/0.jpg">
+  <p>SHELLA & LULU ORANG KAYA BANGET DEBUT PODCAST! KAUM MISQUEEN MINGGIR DULU! </p>
+</div>
+
+<div class="card" onclick="playVideo('6JFqjoHvMg0')">
+  <img src="https://img.youtube.com/vi/6JFqjoHvMg0/0.jpg">
+  <p>Podcast Keluarga Artis S2 | Ep. 9 - EKSKLUSIF!! Bernadya Makan Kue Salju! </p>
+</div>
+
+<div class="card" onclick="playVideo('zA7Eum-xcBA')">
+  <img src="https://img.youtube.com/vi/zA7Eum-xcBA/0.jpg">
+  <p>Lika-liku Mahalini </p>
+</div>
+
+<div class="card" onclick="playVideo('OiyTp7cq9ws')">
+  <img src="https://img.youtube.com/vi/OiyTp7cq9ws/0.jpg">
+  <p>PODHUB SELESAI DISINI, VIDI SELAMANYA DI HATI ❤️ ❤️ ❤️ - CHANDIKA - NINO - TARA - ADHI - VADI </p>
+</div>
+
+<div class="card" onclick="playVideo('dSq0Z5XpoLc')">
+  <img src="https://img.youtube.com/vi/dSq0Z5XpoLc/0.jpg">
+  <p>Pertemuan Bersejarah dr. Tirta dan dr. Gia</p>
+</div>
+
+  </div>
+
+<h3 class="title">✨ Animasi</h3>
+<div class="row">
+
+<div class="card" onclick="playVideo('N01mjHcB-hc')">
+  <img src="https://img.youtube.com/vi/N01mjHcB-hc/0.jpg">
+  <p>Upin & Ipin Bila Hujan Turun Episode Terbaru 2020 | Upin Ipin Terbaru 2020 | Musim 13</p>
+</div>
+
+<div class="card" onclick="playVideo('vJrkwEv2dys?si')">
+  <img src="https://img.youtube.com/vi/vJrkwEv2dys/0.jpg">
+  <p>Upin & Ipin - Amal Jariah</p>
+</div>
+
+  </div>
+<script src="js.js"></script>
+
+</body>
+</html>

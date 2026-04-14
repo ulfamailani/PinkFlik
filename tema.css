@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f3e1e1;
+}
+
+/* MODAL FULLSCREEN */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal iframe {
+  width: 90%;
+  height: 80%;
+  border-radius: 15px;
+}
+
+/* tombol close */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ff66b2;
+  padding: 10px 20px;
+  color: white;
+}
+
+.navbar input {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+}
+
+/* PLAYER */
+.player-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+iframe {
+  width: 80%;
+  height: 400px;
+  border-radius: 15px;
+}
+
+/* VIDEO LIST */
+.title {
+  margin-left: 20px;
+}
+
+/* FIX UTAMA: 6 VIDEO PER BARIS */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  width: calc((100% - 75px) / 6); /* 6 kolom */
+  cursor: pointer;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* THUMBNAIL */
+.card img {
+  width: 100%;
+  display: block;
+}
+
+/* TEXT */
+.card p {
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* CATEGORY BAR */
+.category-bar {
+  display: flex;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #f3e1e1;
+  overflow-x: auto;
+}
+
+.category-bar button {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 15px;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.category-bar button.active {
+  background: #ff66b2;
+  color: white;
+}
+
+.category-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .card {
+    width: calc((100% - 30px) / 3); /* 3 kolom */
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: calc((100% - 15px) / 2); /* 2 kolom */
+  }
+}
